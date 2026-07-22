@@ -1,0 +1,6 @@
+{
+  "name": "Hybrid Image Caption Generator",
+  "description": "An Efficient Deep Learning based Hybrid Model for Image Caption Generation (VGG16 + ResNet50 + YOLO & BiGRU + LSTM), KNRR, JNTUH University.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
